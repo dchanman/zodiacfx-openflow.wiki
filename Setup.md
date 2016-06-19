@@ -8,3 +8,4 @@ The quickstart from [Ryu](http://ryu.readthedocs.io/en/latest/getting_started.ht
 pip install ryu
 ```
 
+For now, no additional optional components were installed.
