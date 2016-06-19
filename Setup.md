@@ -1,5 +1,7 @@
 # Setup
 
+This setup assumes that you are using Ubuntu on your development machine.
+
 ## Zodiac FX Setup
 
 ### Connecting via Serial Port
